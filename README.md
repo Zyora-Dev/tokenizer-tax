@@ -11,6 +11,46 @@ scripts. It is that nobody spent vocabulary on them.
 For the full argument, including what the model actually receives and why
 nobody has fixed this, see **[WRITEUP.md](WRITEUP.md)**.
 
+## Try it on your own text
+
+```sh
+./fetch_data.py                      # once: downloads the tokenizers
+
+./tokentax.py "your text here"
+./tokentax.py --compare "The capital of France is Paris." \
+                        "பிரான்சின் தலைநகரம் பாரிஸ் ஆகும்."
+```
+
+```
+baseline : Latin        31 chars, 31 bytes
+measured : Tamil        33 chars, 91 bytes
+
+tokenizer      tokens  bytes/tok  vs base  $ / 1M copies
+--------------------------------------------------------
+GPT-4o             15       6.07    2.14x          $37.50
+Llama-3.1          46       1.98    6.57x               -
+Qwen2.5            37       2.46    5.29x               -
+Gemma-2            18       5.06    2.57x               -
+Mistral-v3         38       2.39    5.43x               -
+DeepSeek-V3        19       4.79    2.71x               -
+Sarvam-1            8      11.38    1.14x               -
+
+worst: Llama-3.1 at 6.57x    best: Sarvam-1 at 1.14x
+```
+
+`--show` prints what each tokenizer actually emits, which is the part that
+is hard to believe until you see it:
+
+```
+Llama-3.1  [10/10 fragments are not whole characters]
+  ['�', '�', 'ి�', '�', '�', '�', '�', '�', '்�', '�']
+
+Sarvam-1
+  ['பிரான்', 'சின்', 'தலைநக', 'ரம்', 'பா', 'ரிஸ்', 'ஆகும்', '.']
+```
+
+Also takes `--file`, stdin, and `--json`.
+
 ## Method
 
 [FLORES-200](https://github.com/facebookresearch/flores) devtest: 1012
@@ -128,6 +168,7 @@ pays; the only question is who.
 | `cost.py` | dollars and context loss |
 | `explain.py` | coverage against cost, and the two outliers |
 | `probe_odia.py` | rules out corpus shape and Unicode normalisation |
+| `tokentax.py` | CLI: measure any text against every tokenizer |
 
 ## License
 
