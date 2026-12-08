@@ -1,0 +1,114 @@
+{
+ "Llama-3.1": {
+  "vocab": 128256,
+  "counts": {
+   "Latin": 100908,
+   "Devanagari": 1012,
+   "Bengali": 6,
+   "Oriya": 0,
+   "Tamil": 3,
+   "Telugu": 0,
+   "Kannada": 0,
+   "Malayalam": 1,
+   "Gujarati": 0,
+   "Gurmukhi": 0,
+   "Arabic": 3782
+  }
+ },
+ "GPT-4o": {
+  "vocab": 198438,
+  "counts": {
+   "Latin": 136776,
+   "Devanagari": 3963,
+   "Bengali": 2104,
+   "Oriya": 38,
+   "Tamil": 962,
+   "Telugu": 1296,
+   "Kannada": 1297,
+   "Malayalam": 1657,
+   "Gujarati": 1591,
+   "Gurmukhi": 301,
+   "Arabic": 8043
+  }
+ },
+ "Qwen2.5": {
+  "vocab": 151665,
+  "counts": {
+   "Latin": 97986,
+   "Devanagari": 67,
+   "Bengali": 44,
+   "Oriya": 7,
+   "Tamil": 28,
+   "Telugu": 14,
+   "Kannada": 25,
+   "Malayalam": 32,
+   "Gujarati": 16,
+   "Gurmukhi": 10,
+   "Arabic": 3634
+  }
+ },
+ "Gemma-2": {
+  "vocab": 256000,
+  "counts": {
+   "Latin": 187813,
+   "Devanagari": 1516,
+   "Bengali": 289,
+   "Oriya": 69,
+   "Tamil": 325,
+   "Telugu": 233,
+   "Kannada": 154,
+   "Malayalam": 198,
+   "Gujarati": 160,
+   "Gurmukhi": 144,
+   "Arabic": 6131
+  }
+ },
+ "Mistral-v3": {
+  "vocab": 32768,
+  "counts": {
+   "Latin": 27452,
+   "Devanagari": 44,
+   "Bengali": 33,
+   "Oriya": 0,
+   "Tamil": 22,
+   "Telugu": 11,
+   "Kannada": 18,
+   "Malayalam": 4,
+   "Gujarati": 5,
+   "Gurmukhi": 2,
+   "Arabic": 70
+  }
+ },
+ "DeepSeek-V3": {
+  "vocab": 128815,
+  "counts": {
+   "Latin": 75157,
+   "Devanagari": 297,
+   "Bengali": 841,
+   "Oriya": 12,
+   "Tamil": 156,
+   "Telugu": 79,
+   "Kannada": 82,
+   "Malayalam": 55,
+   "Gujarati": 47,
+   "Gurmukhi": 35,
+   "Arabic": 3187
+  }
+ },
+ "Sarvam-1": {
+  "vocab": 68096,
+  "counts": {
+   "Latin": 18066,
+   "Devanagari": 12126,
+   "Bengali": 5299,
+   "Oriya": 1956,
+   "Tamil": 5100,
+   "Telugu": 5916,
+   "Kannada": 5693,
+   "Malayalam": 3592,
+   "Gujarati": 5274,
+   "Gurmukhi": 4751,
+   "Arabic": 0
+  }
+ }
+}

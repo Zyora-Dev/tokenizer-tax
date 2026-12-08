@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Downloaded by fetch_data.py -- not redistributed.
+tok_data/
+.DS_Store
