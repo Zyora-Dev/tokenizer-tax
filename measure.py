@@ -28,13 +28,24 @@ TOKENIZERS = [
 ]
 
 LANGS = [
-    ("English",   "eng_Latn"), ("Hindi",     "hin_Deva"),
-    ("Bengali",   "ben_Beng"), ("Marathi",   "mar_Deva"),
-    ("Telugu",    "tel_Telu"), ("Tamil",     "tam_Taml"),
-    ("Gujarati",  "guj_Gujr"), ("Kannada",   "kan_Knda"),
-    ("Malayalam", "mal_Mlym"), ("Punjabi",   "pan_Guru"),
-    ("Odia",      "ory_Orya"), ("Urdu",      "urd_Arab"),
-    ("Assamese",  "asm_Beng"), ("Nepali",    "npi_Deva"),
+    ("English",   "eng_Latn"),
+    # Indo-Aryan, Devanagari
+    ("Hindi",     "hin_Deva"), ("Marathi",   "mar_Deva"),
+    ("Nepali",    "npi_Deva"), ("Sanskrit",  "san_Deva"),
+    ("Bhojpuri",  "bho_Deva"), ("Maithili",  "mai_Deva"),
+    ("Awadhi",    "awa_Deva"), ("Magahi",    "mag_Deva"),
+    ("Chhattisgarhi", "hne_Deva"), ("Kashmiri (Deva)", "kas_Deva"),
+    # Indo-Aryan, other scripts
+    ("Bengali",   "ben_Beng"), ("Assamese",  "asm_Beng"),
+    ("Gujarati",  "guj_Gujr"), ("Punjabi",   "pan_Guru"),
+    ("Odia",      "ory_Orya"), ("Sinhala",   "sin_Sinh"),
+    ("Urdu",      "urd_Arab"), ("Sindhi",    "snd_Arab"),
+    ("Kashmiri (Arab)", "kas_Arab"),
+    # Dravidian
+    ("Tamil",     "tam_Taml"), ("Telugu",    "tel_Telu"),
+    ("Kannada",   "kan_Knda"), ("Malayalam", "mal_Mlym"),
+    # Tibeto-Burman and Munda
+    ("Manipuri",  "mni_Beng"), ("Santali",   "sat_Olck"),
 ]
 
 def load_lines(code):

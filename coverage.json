@@ -12,6 +12,8 @@
    "Malayalam": 1,
    "Gujarati": 0,
    "Gurmukhi": 0,
+   "Sinhala": 0,
+   "OlChiki": 0,
    "Arabic": 3782
   }
  },
@@ -28,6 +30,8 @@
    "Malayalam": 1657,
    "Gujarati": 1591,
    "Gurmukhi": 301,
+   "Sinhala": 296,
+   "OlChiki": 0,
    "Arabic": 8043
   }
  },
@@ -44,6 +48,8 @@
    "Malayalam": 32,
    "Gujarati": 16,
    "Gurmukhi": 10,
+   "Sinhala": 26,
+   "OlChiki": 1,
    "Arabic": 3634
   }
  },
@@ -60,6 +66,8 @@
    "Malayalam": 198,
    "Gujarati": 160,
    "Gurmukhi": 144,
+   "Sinhala": 82,
+   "OlChiki": 44,
    "Arabic": 6131
   }
  },
@@ -76,6 +84,8 @@
    "Malayalam": 4,
    "Gujarati": 5,
    "Gurmukhi": 2,
+   "Sinhala": 10,
+   "OlChiki": 0,
    "Arabic": 70
   }
  },
@@ -92,6 +102,8 @@
    "Malayalam": 55,
    "Gujarati": 47,
    "Gurmukhi": 35,
+   "Sinhala": 32,
+   "OlChiki": 4,
    "Arabic": 3187
   }
  },
@@ -108,6 +120,8 @@
    "Malayalam": 3592,
    "Gujarati": 5274,
    "Gurmukhi": 4751,
+   "Sinhala": 0,
+   "OlChiki": 0,
    "Arabic": 0
   }
  }

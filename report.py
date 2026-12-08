@@ -2,8 +2,10 @@ import json, os
 HERE=os.path.dirname(os.path.abspath(__file__))
 d=json.load(open(os.path.join(HERE,"results.json")))
 R=d["results"]; N=d["n_sentences"]
-LANGS=["English","Hindi","Bengali","Marathi","Nepali","Urdu","Punjabi","Gujarati",
-       "Odia","Assamese","Telugu","Tamil","Kannada","Malayalam"]
+LANGS=["English","Hindi","Marathi","Nepali","Sanskrit","Bhojpuri","Maithili",
+       "Awadhi","Magahi","Chhattisgarhi","Kashmiri (Deva)","Bengali","Assamese",
+       "Gujarati","Punjabi","Odia","Sinhala","Urdu","Sindhi","Kashmiri (Arab)",
+       "Tamil","Telugu","Kannada","Malayalam","Manipuri","Santali"]
 TOKS=list(R.keys())
 
 print(f"TOKEN RATIO vs ENGLISH  (FLORES-200 devtest, {N} aligned sentences)")

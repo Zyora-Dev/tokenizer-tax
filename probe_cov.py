@@ -27,7 +27,8 @@ def decode_hf(tok_str):
 BLOCK={"Latin":(0x0041,0x024F),"Devanagari":(0x0900,0x097F),"Bengali":(0x0980,0x09FF),
        "Oriya":(0x0B00,0x0B7F),"Tamil":(0x0B80,0x0BFF),"Telugu":(0x0C00,0x0C7F),
        "Kannada":(0x0C80,0x0CFF),"Malayalam":(0x0D00,0x0D7F),"Gujarati":(0x0A80,0x0AFF),
-       "Gurmukhi":(0x0A00,0x0A7F),"Arabic":(0x0600,0x06FF)}
+       "Gurmukhi":(0x0A00,0x0A7F),"Sinhala":(0x0D80,0x0DFF),"OlChiki":(0x1C50,0x1C7F),
+       "Arabic":(0x0600,0x06FF)}
 
 TOKS=[("Llama-3.1","llama31.json"),("GPT-4o",None),("Qwen2.5","qwen25.json"),
       ("Gemma-2","gemma2.json"),("Mistral-v3","mistral.json"),

@@ -22,9 +22,22 @@ TOKENIZERS = {
 # GPT-4o's o200k_base comes from tiktoken, not a file.
 
 FLORES_URL = "https://tinyurl.com/flores200dataset"
-LANGS = ["eng_Latn","hin_Deva","ben_Beng","mar_Deva","tel_Telu","tam_Taml",
-         "guj_Gujr","kan_Knda","mal_Mlym","pan_Guru","ory_Orya","urd_Arab",
-         "asm_Beng","npi_Deva"]
+# Every Indian language in FLORES-200, plus English as the baseline.
+# Kashmiri appears in both Perso-Arabic and Devanagari: the same language in
+# two scripts is the cleanest test of whether script or language drives cost.
+LANGS = [
+    "eng_Latn",
+    # Indo-Aryan, Devanagari
+    "hin_Deva","mar_Deva","npi_Deva","san_Deva","bho_Deva","mai_Deva",
+    "awa_Deva","mag_Deva","hne_Deva","kas_Deva",
+    # Indo-Aryan, other scripts
+    "ben_Beng","asm_Beng","guj_Gujr","pan_Guru","ory_Orya","sin_Sinh",
+    "urd_Arab","snd_Arab","kas_Arab",
+    # Dravidian
+    "tam_Taml","tel_Telu","kan_Knda","mal_Mlym",
+    # Tibeto-Burman and Munda
+    "mni_Beng","sat_Olck",
+]
 
 def fetch_tokenizers():
     os.makedirs(TOK, exist_ok=True)

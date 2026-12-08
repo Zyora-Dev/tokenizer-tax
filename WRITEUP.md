@@ -55,8 +55,10 @@ counts per line therefore compare the cost of **identical meaning**, with
 the script as the only variable.
 
 Seven tokenizers — Llama-3.1, GPT-4o (`o200k_base`), Qwen2.5, Gemma-2,
-Mistral-v3, DeepSeek-V3, Sarvam-1 — across fourteen languages, 1012
-sentences each. No model weights are involved; this measures tokenizers,
+Mistral-v3, DeepSeek-V3, Sarvam-1 — across twenty-six languages: every
+Indian language FLORES-200 carries, plus English. Kashmiri appears twice,
+in Devanagari and in Perso-Arabic, which turns out to be the most
+informative pair in the set. 1012 sentences each. No model weights are involved; this measures tokenizers,
 not models.
 
 Everything is reproducible: `git clone`, then `./run.sh`.
@@ -113,9 +115,16 @@ a character from each script:
 | GPT-4o | 198,438 | 3,963 | 2,104 | 962 | 1,296 | 1,297 | 1,657 | 1,591 | 301 | **38** | 8,043 |
 | Sarvam-1 | 68,096 | 12,126 | 5,299 | 5,100 | 5,916 | 5,693 | 3,592 | 5,274 | 4,751 | **1,956** | **0** |
 
-Coverage predicts cost almost completely. Spearman's rho between a
-script's token count and its cost ratio is **-0.88** on Llama-3.1,
-**-0.90** on Gemma-2, **-0.77** on GPT-4o.
+Coverage is a property of a script, not a language: ten of these languages
+share Devanagari and therefore share its token count exactly. Correlating
+over languages would count that tie ten times, so the claim is tested per
+script, one language each. Spearman's rho between a script's token count
+and its cost is **-0.99** on Mistral-v3 and DeepSeek-V3, **-0.96** on
+GPT-4o and Gemma-2, **-0.92** on Sarvam-1, **-0.87** on Qwen2.5.
+
+Llama-3.1 is the exception at **-0.64**, and it is worth stating rather
+than burying: it holds 3,782 Arabic-script tokens and still charges 3.07x
+for Urdu, so for that tokenizer coverage is necessary but not sufficient.
 
 The cleanest demonstration needs only one tokenizer and one language
 family. Within Llama-3.1:
@@ -139,6 +148,54 @@ which is the signature of falling back to raw UTF-8.
 Note also that Devanagari's 1,012 tokens are shared across Hindi, Marathi
 and Nepali, while Llama-3.1 spends 3,782 tokens on Arabic script and
 100,908 on Latin — 79% of its entire vocabulary.
+
+## Kashmiri, written twice
+
+Everything above compares different languages, which leaves a gap: Tamil
+and English differ in morphology as well as script, so some of the gap
+might be linguistic rather than allocational.
+
+FLORES closes that gap. It carries Kashmiri in both Devanagari and
+Perso-Arabic — same language, same sentences, same morphology, same
+speakers. Only the writing system changes.
+
+| Tokenizer | Devanagari | Perso-Arabic | Penalty |
+|---|---:|---:|---:|
+| Qwen2.5 | 4.37 | 3.47 | 0.79x |
+| DeepSeek-V3 | 3.20 | 3.05 | 0.95x |
+| Mistral-v3 | 4.46 | 4.42 | 0.99x |
+| Gemma-2 | 2.49 | 2.58 | 1.03x |
+| GPT-4o | 2.23 | 2.61 | 1.17x |
+| Llama-3.1 | 2.65 | 3.29 | 1.24x |
+| **Sarvam-1** | **1.95** | **7.27** | **3.73x** |
+
+For six of the seven, the script is worth at most 24% either way. For
+Sarvam-1 it is worth **3.73x**: the same Kashmiri sentence costs nearly
+four times as much written in the script most Kashmiri speakers actually
+use.
+
+Language held constant, cost moved by a factor of four. Whatever is being
+priced, it is not the language.
+
+## Santali
+
+Santali is a scheduled language of India, written in Ol Chiki, a script
+devised for it in the 1920s.
+
+| Tokenizer | Ol Chiki tokens | Cost | Bytes/token |
+|---|---:|---:|---:|
+| GPT-4o | 0 | **13.70x** | 1.00 |
+| Llama-3.1 | 0 | 12.74x | 1.07 |
+| Mistral-v3 | 0 | 12.33x | 1.00 |
+| Sarvam-1 | 0 | 11.77x | 1.00 |
+| Qwen2.5 | 1 | 8.92x | 1.50 |
+| DeepSeek-V3 | 4 | 6.42x | 2.13 |
+| Gemma-2 | 44 | 5.16x | 2.65 |
+
+13.70x is GPT-4o's worst result in the entire measurement — worse than
+Odia's 4.98x, and worse than any language it handles in any other script.
+Four tokenizers hold exactly zero Ol Chiki tokens and bill at 1.00 bytes
+per token, which is the arithmetic floor: every byte is its own token.
 
 ## Odia
 

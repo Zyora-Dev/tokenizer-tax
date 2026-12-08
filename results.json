@@ -16,47 +16,77 @@
      "bytes_per_tok": 4.91991184026156,
      "ratio": 2.521511906076331
     },
-    "Bengali": {
-     "tok_per_sent": 154.59782608695653,
-     "total_tokens": 156453,
-     "bytes_per_tok": 2.203102529194071,
-     "ratio": 5.758087666997903
-    },
     "Marathi": {
      "tok_per_sent": 75.11758893280633,
      "total_tokens": 76019,
      "bytes_per_tok": 4.676607163998474,
      "ratio": 2.7977991240661
     },
-    "Telugu": {
-     "tok_per_sent": 222.5899209486166,
-     "total_tokens": 225261,
-     "bytes_per_tok": 1.5700720497556169,
-     "ratio": 8.290493540907585
+    "Nepali": {
+     "tok_per_sent": 69.35573122529644,
+     "total_tokens": 70188,
+     "bytes_per_tok": 4.8366102467658285,
+     "ratio": 2.5831953185381473
     },
-    "Tamil": {
-     "tok_per_sent": 205.3083003952569,
-     "total_tokens": 207772,
-     "bytes_per_tok": 2.029344666268795,
-     "ratio": 7.646829340105259
+    "Sanskrit": {
+     "tok_per_sent": 70.7302371541502,
+     "total_tokens": 71579,
+     "bytes_per_tok": 4.843697173752078,
+     "ratio": 2.634389606565824
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 69.57411067193677,
+     "total_tokens": 70409,
+     "bytes_per_tok": 4.666363675098354,
+     "ratio": 2.5913289904677783
+    },
+    "Maithili": {
+     "tok_per_sent": 69.49901185770752,
+     "total_tokens": 70333,
+     "bytes_per_tok": 4.7681600386731695,
+     "ratio": 2.5885318906186745
+    },
+    "Awadhi": {
+     "tok_per_sent": 68.02569169960475,
+     "total_tokens": 68842,
+     "bytes_per_tok": 4.8015455681124894,
+     "ratio": 2.5336572080527033
+    },
+    "Magahi": {
+     "tok_per_sent": 68.72529644268775,
+     "total_tokens": 69550,
+     "bytes_per_tok": 4.697368799424874,
+     "ratio": 2.5597144013838284
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 66.4703557312253,
+     "total_tokens": 67268,
+     "bytes_per_tok": 4.8471338526491055,
+     "ratio": 2.475727798019948
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 71.07312252964427,
+     "total_tokens": 71926,
+     "bytes_per_tok": 4.413035619942719,
+     "ratio": 2.6471605756137055
+    },
+    "Bengali": {
+     "tok_per_sent": 154.59782608695653,
+     "total_tokens": 156453,
+     "bytes_per_tok": 2.203102529194071,
+     "ratio": 5.758087666997903
+    },
+    "Assamese": {
+     "tok_per_sent": 164.15612648221344,
+     "total_tokens": 166126,
+     "bytes_per_tok": 2.016914871844263,
+     "ratio": 6.114092230687129
     },
     "Gujarati": {
      "tok_per_sent": 205.8083003952569,
      "total_tokens": 208278,
      "bytes_per_tok": 1.589548584103938,
      "ratio": 7.665452136469029
-    },
-    "Kannada": {
-     "tok_per_sent": 237.8171936758893,
-     "total_tokens": 240671,
-     "bytes_per_tok": 1.5597226088726934,
-     "ratio": 8.857642339258769
-    },
-    "Malayalam": {
-     "tok_per_sent": 239.90316205533597,
-     "total_tokens": 242782,
-     "bytes_per_tok": 1.6959782850458436,
-     "ratio": 8.935335467962165
     },
     "Punjabi": {
      "tok_per_sent": 209.76383399209487,
@@ -70,23 +100,65 @@
      "bytes_per_tok": 1.0936930776352976,
      "ratio": 12.163483125391043
     },
+    "Sinhala": {
+     "tok_per_sent": 231.72332015810278,
+     "total_tokens": 234504,
+     "bytes_per_tok": 1.475693378364548,
+     "ratio": 8.630672408082146
+    },
     "Urdu": {
      "tok_per_sent": 82.5207509881423,
      "total_tokens": 83511,
      "bytes_per_tok": 2.7744847984097905,
      "ratio": 3.073534282875124
     },
-    "Assamese": {
-     "tok_per_sent": 164.15612648221344,
-     "total_tokens": 166126,
-     "bytes_per_tok": 2.016914871844263,
-     "ratio": 6.114092230687129
+    "Sindhi": {
+     "tok_per_sent": 76.77371541501977,
+     "total_tokens": 77695,
+     "bytes_per_tok": 2.7270866851148723,
+     "ratio": 2.8594825365279157
     },
-    "Nepali": {
-     "tok_per_sent": 69.35573122529644,
-     "total_tokens": 70188,
-     "bytes_per_tok": 4.8366102467658285,
-     "ratio": 2.5831953185381473
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 88.44861660079052,
+     "total_tokens": 89510,
+     "bytes_per_tok": 2.5492012065690983,
+     "ratio": 3.2943211512274115
+    },
+    "Tamil": {
+     "tok_per_sent": 205.3083003952569,
+     "total_tokens": 207772,
+     "bytes_per_tok": 2.029344666268795,
+     "ratio": 7.646829340105259
+    },
+    "Telugu": {
+     "tok_per_sent": 222.5899209486166,
+     "total_tokens": 225261,
+     "bytes_per_tok": 1.5700720497556169,
+     "ratio": 8.290493540907585
+    },
+    "Kannada": {
+     "tok_per_sent": 237.8171936758893,
+     "total_tokens": 240671,
+     "bytes_per_tok": 1.5597226088726934,
+     "ratio": 8.857642339258769
+    },
+    "Malayalam": {
+     "tok_per_sent": 239.90316205533597,
+     "total_tokens": 242782,
+     "bytes_per_tok": 1.6959782850458436,
+     "ratio": 8.935335467962165
+    },
+    "Manipuri": {
+     "tok_per_sent": 179.06620553359684,
+     "total_tokens": 181215,
+     "bytes_per_tok": 2.030350688408796,
+     "ratio": 6.6694269625703875
+    },
+    "Santali": {
+     "tok_per_sent": 342.1294466403162,
+     "total_tokens": 346235,
+     "bytes_per_tok": 1.0666599275058848,
+     "ratio": 12.742814029663979
     }
    }
   },
@@ -105,47 +177,77 @@
      "bytes_per_tok": 7.9731526161415465,
      "ratio": 1.5731775387935845
     },
-    "Bengali": {
-     "tok_per_sent": 45.051383399209485,
-     "total_tokens": 45592,
-     "bytes_per_tok": 7.5601421301982805,
-     "ratio": 1.6965727682060059
-    },
     "Marathi": {
      "tok_per_sent": 48.20454545454545,
      "total_tokens": 48783,
      "bytes_per_tok": 7.287600188590288,
      "ratio": 1.8153164886689241
     },
-    "Telugu": {
-     "tok_per_sent": 51.234189723320156,
-     "total_tokens": 51849,
-     "bytes_per_tok": 6.82126945553434,
-     "ratio": 1.929408700182339
+    "Nepali": {
+     "tok_per_sent": 42.862648221343875,
+     "total_tokens": 43377,
+     "bytes_per_tok": 7.826082947183991,
+     "ratio": 1.614148029620809
     },
-    "Tamil": {
-     "tok_per_sent": 52.56818181818182,
-     "total_tokens": 53199,
-     "bytes_per_tok": 7.92573168668584,
-     "ratio": 1.979644996836974
+    "Sanskrit": {
+     "tok_per_sent": 55.36462450592885,
+     "total_tokens": 56029,
+     "bytes_per_tok": 6.187991932749112,
+     "ratio": 2.0849551594537266
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 47.06521739130435,
+     "total_tokens": 47630,
+     "bytes_per_tok": 6.89804744908671,
+     "ratio": 1.7724109701187065
+    },
+    "Maithili": {
+     "tok_per_sent": 46.69565217391305,
+     "total_tokens": 47256,
+     "bytes_per_tok": 7.096643812425936,
+     "ratio": 1.758493655341793
+    },
+    "Awadhi": {
+     "tok_per_sent": 45.28162055335969,
+     "total_tokens": 45825,
+     "bytes_per_tok": 7.213267866884888,
+     "ratio": 1.70524318088788
+    },
+    "Magahi": {
+     "tok_per_sent": 45.594861660079054,
+     "total_tokens": 46142,
+     "bytes_per_tok": 7.080360625893979,
+     "ratio": 1.7170394075838202
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 45.91403162055336,
+     "total_tokens": 46465,
+     "bytes_per_tok": 7.017260303454213,
+     "ratio": 1.7290589067093365
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 59.2203557312253,
+     "total_tokens": 59931,
+     "bytes_per_tok": 5.296290734344496,
+     "ratio": 2.230156662821419
+    },
+    "Bengali": {
+     "tok_per_sent": 45.051383399209485,
+     "total_tokens": 45592,
+     "bytes_per_tok": 7.5601421301982805,
+     "ratio": 1.6965727682060059
+    },
+    "Assamese": {
+     "tok_per_sent": 52.79940711462451,
+     "total_tokens": 53433,
+     "bytes_per_tok": 6.270694140325267,
+     "ratio": 1.988352621590444
     },
     "Gujarati": {
      "tok_per_sent": 47.56422924901186,
      "total_tokens": 48135,
      "bytes_per_tok": 6.87790588968526,
      "ratio": 1.7912030662746996
-    },
-    "Kannada": {
-     "tok_per_sent": 52.276679841897234,
-     "total_tokens": 52904,
-     "bytes_per_tok": 7.095493724482081,
-     "ratio": 1.9686674357161462
-    },
-    "Malayalam": {
-     "tok_per_sent": 51.9604743083004,
-     "total_tokens": 52584,
-     "bytes_per_tok": 7.830385668644454,
-     "ratio": 1.9567595728054181
     },
     "Punjabi": {
      "tok_per_sent": 69.51086956521739,
@@ -159,23 +261,65 @@
      "bytes_per_tok": 2.698240532692351,
      "ratio": 4.984966323075206
     },
+    "Sinhala": {
+     "tok_per_sent": 71.57312252964427,
+     "total_tokens": 72432,
+     "bytes_per_tok": 4.7776673293571905,
+     "ratio": 2.695344769843337
+    },
     "Urdu": {
      "tok_per_sent": 43.88537549407115,
      "total_tokens": 44412,
      "bytes_per_tok": 5.217058452670449,
      "ratio": 1.6526625237226957
     },
-    "Assamese": {
-     "tok_per_sent": 52.79940711462451,
-     "total_tokens": 53433,
-     "bytes_per_tok": 6.270694140325267,
-     "ratio": 1.988352621590444
+    "Sindhi": {
+     "tok_per_sent": 45.41205533596838,
+     "total_tokens": 45957,
+     "bytes_per_tok": 4.61041843462367,
+     "ratio": 1.7101551743385555
     },
-    "Nepali": {
-     "tok_per_sent": 42.862648221343875,
-     "total_tokens": 43377,
-     "bytes_per_tok": 7.826082947183991,
-     "ratio": 1.614148029620809
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 69.21936758893281,
+     "total_tokens": 70050,
+     "bytes_per_tok": 3.2573733047822984,
+     "ratio": 2.606705615301604
+    },
+    "Tamil": {
+     "tok_per_sent": 52.56818181818182,
+     "total_tokens": 53199,
+     "bytes_per_tok": 7.92573168668584,
+     "ratio": 1.979644996836974
+    },
+    "Telugu": {
+     "tok_per_sent": 51.234189723320156,
+     "total_tokens": 51849,
+     "bytes_per_tok": 6.82126945553434,
+     "ratio": 1.929408700182339
+    },
+    "Kannada": {
+     "tok_per_sent": 52.276679841897234,
+     "total_tokens": 52904,
+     "bytes_per_tok": 7.095493724482081,
+     "ratio": 1.9686674357161462
+    },
+    "Malayalam": {
+     "tok_per_sent": 51.9604743083004,
+     "total_tokens": 52584,
+     "bytes_per_tok": 7.830385668644454,
+     "ratio": 1.9567595728054181
+    },
+    "Manipuri": {
+     "tok_per_sent": 81.5800395256917,
+     "total_tokens": 82559,
+     "bytes_per_tok": 4.456570452645987,
+     "ratio": 3.07219141889629
+    },
+    "Santali": {
+     "tok_per_sent": 363.79249011857706,
+     "total_tokens": 368158,
+     "bytes_per_tok": 1.0031426724395505,
+     "ratio": 13.699921854649647
     }
    }
   },
@@ -194,47 +338,77 @@
      "bytes_per_tok": 2.763867592676107,
      "ratio": 4.41537236160892
     },
-    "Bengali": {
-     "tok_per_sent": 137.1679841897233,
-     "total_tokens": 138814,
-     "bytes_per_tok": 2.4830492601610787,
-     "ratio": 5.02566887513124
-    },
     "Marathi": {
      "tok_per_sent": 125.96442687747036,
      "total_tokens": 127476,
      "bytes_per_tok": 2.788846527973893,
      "ratio": 4.6151840990550665
     },
-    "Telugu": {
-     "tok_per_sent": 190.87845849802372,
-     "total_tokens": 193169,
-     "bytes_per_tok": 1.8309148983532555,
-     "ratio": 6.99355562796423
+    "Nepali": {
+     "tok_per_sent": 120.51185770750988,
+     "total_tokens": 121958,
+     "bytes_per_tok": 2.783515636530609,
+     "ratio": 4.4154085659462
     },
-    "Tamil": {
-     "tok_per_sent": 166.82608695652175,
-     "total_tokens": 168828,
-     "bytes_per_tok": 2.4974589523064896,
-     "ratio": 6.112305854241338
+    "Sanskrit": {
+     "tok_per_sent": 123.0098814229249,
+     "total_tokens": 124486,
+     "bytes_per_tok": 2.7851083655993447,
+     "ratio": 4.5069331305890445
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 117.37845849802372,
+     "total_tokens": 118787,
+     "bytes_per_tok": 2.7659087273859932,
+     "ratio": 4.300604612432569
+    },
+    "Maithili": {
+     "tok_per_sent": 119.70454545454545,
+     "total_tokens": 121141,
+     "bytes_per_tok": 2.7683360711897707,
+     "ratio": 4.385829622388762
+    },
+    "Awadhi": {
+     "tok_per_sent": 117.46343873517786,
+     "total_tokens": 118873,
+     "bytes_per_tok": 2.7806819042171056,
+     "ratio": 4.3037181854386155
+    },
+    "Magahi": {
+     "tok_per_sent": 114.36561264822134,
+     "total_tokens": 115738,
+     "bytes_per_tok": 2.8227721232438783,
+     "ratio": 4.190217588067051
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 114.95256916996047,
+     "total_tokens": 116332,
+     "bytes_per_tok": 2.802814358903827,
+     "ratio": 4.211722964411136
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 119.17292490118577,
+     "total_tokens": 120603,
+     "bytes_per_tok": 2.6318748289843534,
+     "ratio": 4.366351688932334
+    },
+    "Bengali": {
+     "tok_per_sent": 137.1679841897233,
+     "total_tokens": 138814,
+     "bytes_per_tok": 2.4830492601610787,
+     "ratio": 5.02566887513124
+    },
+    "Assamese": {
+     "tok_per_sent": 146.9990118577075,
+     "total_tokens": 148763,
+     "bytes_per_tok": 2.2523208055766557,
+     "ratio": 5.385865826726041
     },
     "Gujarati": {
      "tok_per_sent": 183.91205533596838,
      "total_tokens": 186119,
      "bytes_per_tok": 1.7787974360489793,
      "ratio": 6.738315050143007
-    },
-    "Kannada": {
-     "tok_per_sent": 188.8606719367589,
-     "total_tokens": 191127,
-     "bytes_per_tok": 1.9640343855132973,
-     "ratio": 6.919626371239275
-    },
-    "Malayalam": {
-     "tok_per_sent": 197.21640316205534,
-     "total_tokens": 199583,
-     "bytes_per_tok": 2.063066493639238,
-     "ratio": 7.225770247275624
     },
     "Punjabi": {
      "tok_per_sent": 198.60375494071147,
@@ -248,23 +422,65 @@
      "bytes_per_tok": 1.3492663115497605,
      "ratio": 9.698888526845515
     },
+    "Sinhala": {
+     "tok_per_sent": 187.70355731225297,
+     "total_tokens": 189956,
+     "bytes_per_tok": 1.8217692518267388,
+     "ratio": 6.877231092284855
+    },
     "Urdu": {
      "tok_per_sent": 85.9298418972332,
      "total_tokens": 86961,
      "bytes_per_tok": 2.664412782741689,
      "ratio": 3.1483653741718256
     },
-    "Assamese": {
-     "tok_per_sent": 146.9990118577075,
-     "total_tokens": 148763,
-     "bytes_per_tok": 2.2523208055766557,
-     "ratio": 5.385865826726041
+    "Sindhi": {
+     "tok_per_sent": 77.6501976284585,
+     "total_tokens": 78582,
+     "bytes_per_tok": 2.6963044972131023,
+     "ratio": 2.845009232106006
     },
-    "Nepali": {
-     "tok_per_sent": 120.51185770750988,
-     "total_tokens": 121958,
-     "bytes_per_tok": 2.783515636530609,
-     "ratio": 4.4154085659462
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 94.59881422924902,
+     "total_tokens": 95734,
+     "bytes_per_tok": 2.3834687780725763,
+     "ratio": 3.46598602512581
+    },
+    "Tamil": {
+     "tok_per_sent": 166.82608695652175,
+     "total_tokens": 168828,
+     "bytes_per_tok": 2.4974589523064896,
+     "ratio": 6.112305854241338
+    },
+    "Telugu": {
+     "tok_per_sent": 190.87845849802372,
+     "total_tokens": 193169,
+     "bytes_per_tok": 1.8309148983532555,
+     "ratio": 6.99355562796423
+    },
+    "Kannada": {
+     "tok_per_sent": 188.8606719367589,
+     "total_tokens": 191127,
+     "bytes_per_tok": 1.9640343855132973,
+     "ratio": 6.919626371239275
+    },
+    "Malayalam": {
+     "tok_per_sent": 197.21640316205534,
+     "total_tokens": 199583,
+     "bytes_per_tok": 2.063066493639238,
+     "ratio": 7.225770247275624
+    },
+    "Manipuri": {
+     "tok_per_sent": 153.02272727272728,
+     "total_tokens": 154859,
+     "bytes_per_tok": 2.3759032410127925,
+     "ratio": 5.60656746678252
+    },
+    "Santali": {
+     "tok_per_sent": 243.45158102766797,
+     "total_tokens": 246373,
+     "bytes_per_tok": 1.4990076022940826,
+     "ratio": 8.919771188588392
     }
    }
   },
@@ -283,47 +499,77 @@
      "bytes_per_tok": 6.691673945842928,
      "ratio": 1.8631454357153423
     },
-    "Bengali": {
-     "tok_per_sent": 71.74901185770752,
-     "total_tokens": 72610,
-     "bytes_per_tok": 4.7470320892439055,
-     "ratio": 2.685678354786211
-    },
     "Marathi": {
      "tok_per_sent": 60.26383399209486,
      "total_tokens": 60987,
      "bytes_per_tok": 5.829291488349976,
      "ratio": 2.2557700843320014
     },
-    "Telugu": {
-     "tok_per_sent": 76.55731225296442,
-     "total_tokens": 77476,
-     "bytes_per_tok": 4.564974959987609,
-     "ratio": 2.865660600680574
+    "Nepali": {
+     "tok_per_sent": 56.89723320158103,
+     "total_tokens": 57580,
+     "bytes_per_tok": 5.8956582146578675,
+     "ratio": 2.129752922029886
     },
-    "Tamil": {
-     "tok_per_sent": 69.41798418972331,
-     "total_tokens": 70251,
-     "bytes_per_tok": 6.001921680830166,
-     "ratio": 2.598424323124722
+    "Sanskrit": {
+     "tok_per_sent": 60.9604743083004,
+     "total_tokens": 61692,
+     "bytes_per_tok": 5.619966932503404,
+     "ratio": 2.2818464269862404
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 56.598814229249015,
+     "total_tokens": 57278,
+     "bytes_per_tok": 5.736129054785432,
+     "ratio": 2.1185826305666517
+    },
+    "Maithili": {
+     "tok_per_sent": 60.86067193675889,
+     "total_tokens": 61591,
+     "bytes_per_tok": 5.444935136627104,
+     "ratio": 2.27811066725847
+    },
+    "Awadhi": {
+     "tok_per_sent": 54.548418972332016,
+     "total_tokens": 55203,
+     "bytes_per_tok": 5.987862978461315,
+     "ratio": 2.041833111407013
+    },
+    "Magahi": {
+     "tok_per_sent": 54.933794466403164,
+     "total_tokens": 55593,
+     "bytes_per_tok": 5.876675120968467,
+     "ratio": 2.056258322237017
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 55.448616600790515,
+     "total_tokens": 56114,
+     "bytes_per_tok": 5.810617671169405,
+     "ratio": 2.0755289243971
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 66.49703557312253,
+     "total_tokens": 67295,
+     "bytes_per_tok": 4.716724868117988,
+     "ratio": 2.489088622577304
+    },
+    "Bengali": {
+     "tok_per_sent": 71.74901185770752,
+     "total_tokens": 72610,
+     "bytes_per_tok": 4.7470320892439055,
+     "ratio": 2.685678354786211
+    },
+    "Assamese": {
+     "tok_per_sent": 86.26086956521739,
+     "total_tokens": 87296,
+     "bytes_per_tok": 3.838228555718475,
+     "ratio": 3.22888001183607
     },
     "Gujarati": {
      "tok_per_sent": 80.55533596837945,
      "total_tokens": 81522,
      "bytes_per_tok": 4.061087804519025,
      "ratio": 3.015312916111851
-    },
-    "Kannada": {
-     "tok_per_sent": 88.31324110671937,
-     "total_tokens": 89373,
-     "bytes_per_tok": 4.200149933425084,
-     "ratio": 3.3057035064358633
-    },
-    "Malayalam": {
-     "tok_per_sent": 86.67490118577075,
-     "total_tokens": 87715,
-     "bytes_per_tok": 4.694214216496609,
-     "ratio": 3.2443778665483056
     },
     "Punjabi": {
      "tok_per_sent": 86.37549407114625,
@@ -337,23 +583,65 @@
      "bytes_per_tok": 2.680333096043187,
      "ratio": 4.988015978695073
     },
+    "Sinhala": {
+     "tok_per_sent": 108.8705533596838,
+     "total_tokens": 110177,
+     "bytes_per_tok": 3.1409096272361747,
+     "ratio": 4.075196034916408
+    },
     "Urdu": {
      "tok_per_sent": 51.51877470355731,
      "total_tokens": 52137,
      "bytes_per_tok": 4.444060839710762,
      "ratio": 1.9284287616511318
     },
-    "Assamese": {
-     "tok_per_sent": 86.26086956521739,
-     "total_tokens": 87296,
-     "bytes_per_tok": 3.838228555718475,
-     "ratio": 3.22888001183607
+    "Sindhi": {
+     "tok_per_sent": 63.4397233201581,
+     "total_tokens": 64201,
+     "bytes_per_tok": 3.3002756966402393,
+     "ratio": 2.374648616659269
     },
-    "Nepali": {
-     "tok_per_sent": 56.89723320158103,
-     "total_tokens": 57580,
-     "bytes_per_tok": 5.8956582146578675,
-     "ratio": 2.129752922029886
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 68.82411067193677,
+     "total_tokens": 69650,
+     "bytes_per_tok": 3.2760804020100505,
+     "ratio": 2.576194703358485
+    },
+    "Tamil": {
+     "tok_per_sent": 69.41798418972331,
+     "total_tokens": 70251,
+     "bytes_per_tok": 6.001921680830166,
+     "ratio": 2.598424323124722
+    },
+    "Telugu": {
+     "tok_per_sent": 76.55731225296442,
+     "total_tokens": 77476,
+     "bytes_per_tok": 4.564974959987609,
+     "ratio": 2.865660600680574
+    },
+    "Kannada": {
+     "tok_per_sent": 88.31324110671937,
+     "total_tokens": 89373,
+     "bytes_per_tok": 4.200149933425084,
+     "ratio": 3.3057035064358633
+    },
+    "Malayalam": {
+     "tok_per_sent": 86.67490118577075,
+     "total_tokens": 87715,
+     "bytes_per_tok": 4.694214216496609,
+     "ratio": 3.2443778665483056
+    },
+    "Manipuri": {
+     "tok_per_sent": 98.10671936758894,
+     "total_tokens": 99284,
+     "bytes_per_tok": 3.7058337697917088,
+     "ratio": 3.6722888001183605
+    },
+    "Santali": {
+     "tok_per_sent": 137.91403162055337,
+     "total_tokens": 139569,
+     "bytes_per_tok": 2.6461105259763986,
+     "ratio": 5.162339103417666
     }
    }
   },
@@ -372,47 +660,77 @@
      "bytes_per_tok": 2.4675915080527084,
      "ratio": 4.553788712204554
     },
-    "Bengali": {
-     "tok_per_sent": 145.22529644268775,
-     "total_tokens": 146968,
-     "bytes_per_tok": 2.3452860486636546,
-     "ratio": 4.8994232756609
-    },
     "Marathi": {
      "tok_per_sent": 138.16600790513834,
      "total_tokens": 139824,
      "bytes_per_tok": 2.5425606476713583,
      "ratio": 4.661266126612661
     },
-    "Telugu": {
-     "tok_per_sent": 212.81126482213438,
-     "total_tokens": 215365,
-     "bytes_per_tok": 1.6422167018782068,
-     "ratio": 7.1795512884621795
+    "Nepali": {
+     "tok_per_sent": 131.62450592885375,
+     "total_tokens": 133204,
+     "bytes_per_tok": 2.548512056694994,
+     "ratio": 4.44057739107244
     },
-    "Tamil": {
-     "tok_per_sent": 173.2173913043478,
-     "total_tokens": 175296,
-     "bytes_per_tok": 2.405308734939759,
-     "ratio": 5.843784378437843
+    "Sanskrit": {
+     "tok_per_sent": 136.32806324110672,
+     "total_tokens": 137964,
+     "bytes_per_tok": 2.5130251369922587,
+     "ratio": 4.599259925992599
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 131.29347826086956,
+     "total_tokens": 132869,
+     "bytes_per_tok": 2.47276640901941,
+     "ratio": 4.42940960762743
+    },
+    "Maithili": {
+     "tok_per_sent": 136.45454545454547,
+     "total_tokens": 138092,
+     "bytes_per_tok": 2.428518668713611,
+     "ratio": 4.603527019368604
+    },
+    "Awadhi": {
+     "tok_per_sent": 131.58695652173913,
+     "total_tokens": 133166,
+     "bytes_per_tok": 2.482225192616734,
+     "ratio": 4.439310597726439
+    },
+    "Magahi": {
+     "tok_per_sent": 130.2005928853755,
+     "total_tokens": 131763,
+     "bytes_per_tok": 2.479466921669968,
+     "ratio": 4.392539253925393
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 129.62648221343875,
+     "total_tokens": 131182,
+     "bytes_per_tok": 2.4855315515848213,
+     "ratio": 4.373170650398373
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 132.34288537549406,
+     "total_tokens": 133931,
+     "bytes_per_tok": 2.3699666246052074,
+     "ratio": 4.464813147981465
+    },
+    "Bengali": {
+     "tok_per_sent": 145.22529644268775,
+     "total_tokens": 146968,
+     "bytes_per_tok": 2.3452860486636546,
+     "ratio": 4.8994232756609
+    },
+    "Assamese": {
+     "tok_per_sent": 168.2411067193676,
+     "total_tokens": 170260,
+     "bytes_per_tok": 1.9679431457770469,
+     "ratio": 5.675900923425676
     },
     "Gujarati": {
      "tok_per_sent": 255.93478260869566,
      "total_tokens": 259006,
      "bytes_per_tok": 1.2782252148598874,
      "ratio": 8.634396773010634
-    },
-    "Kannada": {
-     "tok_per_sent": 185.76482213438734,
-     "total_tokens": 187994,
-     "bytes_per_tok": 1.9967658542293902,
-     "ratio": 6.267093376004267
-    },
-    "Malayalam": {
-     "tok_per_sent": 320.7865612648221,
-     "total_tokens": 324636,
-     "bytes_per_tok": 1.2683528628987544,
-     "ratio": 10.822282228222821
     },
     "Punjabi": {
      "tok_per_sent": 308.34387351778656,
@@ -426,23 +744,65 @@
      "bytes_per_tok": 1.0062889755011135,
      "ratio": 11.974530786411973
     },
+    "Sinhala": {
+     "tok_per_sent": 219.3181818181818,
+     "total_tokens": 221950,
+     "bytes_per_tok": 1.5591619734174365,
+     "ratio": 7.399073240657399
+    },
     "Urdu": {
      "tok_per_sent": 127.4901185770751,
      "total_tokens": 129020,
      "bytes_per_tok": 1.7958456053325065,
      "ratio": 4.301096776344301
     },
-    "Assamese": {
-     "tok_per_sent": 168.2411067193676,
-     "total_tokens": 170260,
-     "bytes_per_tok": 1.9679431457770469,
-     "ratio": 5.675900923425676
+    "Sindhi": {
+     "tok_per_sent": 127.81126482213439,
+     "total_tokens": 129345,
+     "bytes_per_tok": 1.638107387220225,
+     "ratio": 4.311931193119312
     },
-    "Nepali": {
-     "tok_per_sent": 131.62450592885375,
-     "total_tokens": 133204,
-     "bytes_per_tok": 2.548512056694994,
-     "ratio": 4.44057739107244
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 130.97924901185772,
+     "total_tokens": 132551,
+     "bytes_per_tok": 1.721443067196777,
+     "ratio": 4.41880854752142
+    },
+    "Tamil": {
+     "tok_per_sent": 173.2173913043478,
+     "total_tokens": 175296,
+     "bytes_per_tok": 2.405308734939759,
+     "ratio": 5.843784378437843
+    },
+    "Telugu": {
+     "tok_per_sent": 212.81126482213438,
+     "total_tokens": 215365,
+     "bytes_per_tok": 1.6422167018782068,
+     "ratio": 7.1795512884621795
+    },
+    "Kannada": {
+     "tok_per_sent": 185.76482213438734,
+     "total_tokens": 187994,
+     "bytes_per_tok": 1.9967658542293902,
+     "ratio": 6.267093376004267
+    },
+    "Malayalam": {
+     "tok_per_sent": 320.7865612648221,
+     "total_tokens": 324636,
+     "bytes_per_tok": 1.2683528628987544,
+     "ratio": 10.822282228222821
+    },
+    "Manipuri": {
+     "tok_per_sent": 158.65316205533597,
+     "total_tokens": 160557,
+     "bytes_per_tok": 2.2915849199972596,
+     "ratio": 5.3524352435243525
+    },
+    "Santali": {
+     "tok_per_sent": 365.44367588932806,
+     "total_tokens": 369829,
+     "bytes_per_tok": 0.998610168483272,
+     "ratio": 12.32886621995533
     }
    }
   },
@@ -461,47 +821,77 @@
      "bytes_per_tok": 4.460230505603853,
      "ratio": 2.794756111090566
     },
-    "Bengali": {
-     "tok_per_sent": 53.88537549407115,
-     "total_tokens": 54532,
-     "bytes_per_tok": 6.320729113181251,
-     "ratio": 2.0166413963980623
-    },
     "Marathi": {
      "tok_per_sent": 80.03853754940711,
      "total_tokens": 80999,
      "bytes_per_tok": 4.389078877517006,
      "ratio": 2.9954143707703116
     },
-    "Telugu": {
-     "tok_per_sent": 99.9802371541502,
-     "total_tokens": 101180,
-     "bytes_per_tok": 3.4955129472227715,
-     "ratio": 3.7417255279020747
+    "Nepali": {
+     "tok_per_sent": 79.28754940711462,
+     "total_tokens": 80239,
+     "bytes_per_tok": 4.230760602699435,
+     "ratio": 2.9673089012980287
     },
-    "Tamil": {
-     "tok_per_sent": 82.03656126482214,
-     "total_tokens": 83021,
-     "bytes_per_tok": 5.078727069054818,
-     "ratio": 3.070189711918938
+    "Sanskrit": {
+     "tok_per_sent": 76.30237154150197,
+     "total_tokens": 77218,
+     "bytes_per_tok": 4.489976430365977,
+     "ratio": 2.8555896601457045
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 77.71442687747036,
+     "total_tokens": 78647,
+     "bytes_per_tok": 4.177578292878304,
+     "ratio": 2.9084353389297735
+    },
+    "Maithili": {
+     "tok_per_sent": 83.40316205533597,
+     "total_tokens": 84404,
+     "bytes_per_tok": 3.973259561158239,
+     "ratio": 3.1213342701823157
+    },
+    "Awadhi": {
+     "tok_per_sent": 77.46442687747036,
+     "total_tokens": 78394,
+     "bytes_per_tok": 4.216496160420441,
+     "ratio": 2.8990791760659738
+    },
+    "Magahi": {
+     "tok_per_sent": 77.06126482213439,
+     "total_tokens": 77986,
+     "bytes_per_tok": 4.189239094196394,
+     "ratio": 2.883990976665064
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 77.73814229249012,
+     "total_tokens": 78671,
+     "bytes_per_tok": 4.144564070623228,
+     "ratio": 2.9093228800710036
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 85.59387351778656,
+     "total_tokens": 86621,
+     "bytes_per_tok": 3.6643769986492885,
+     "ratio": 3.2033208831034354
+    },
+    "Bengali": {
+     "tok_per_sent": 53.88537549407115,
+     "total_tokens": 54532,
+     "bytes_per_tok": 6.320729113181251,
+     "ratio": 2.0166413963980623
+    },
+    "Assamese": {
+     "tok_per_sent": 71.97332015810277,
+     "total_tokens": 72837,
+     "bytes_per_tok": 4.60016200557409,
+     "ratio": 2.693576420990348
     },
     "Gujarati": {
      "tok_per_sent": 103.18083003952569,
      "total_tokens": 104419,
      "bytes_per_tok": 3.1705724054051467,
      "ratio": 3.8615066010872376
-    },
-    "Kannada": {
-     "tok_per_sent": 98.46739130434783,
-     "total_tokens": 99649,
-     "bytes_per_tok": 3.767022248090799,
-     "ratio": 3.6851077992677785
-    },
-    "Malayalam": {
-     "tok_per_sent": 117.99209486166008,
-     "total_tokens": 119408,
-     "bytes_per_tok": 3.4482865469650275,
-     "ratio": 4.415813024666248
     },
     "Punjabi": {
      "tok_per_sent": 119.58300395256917,
@@ -515,23 +905,65 @@
      "bytes_per_tok": 2.410417653060544,
      "ratio": 5.545541954809364
     },
+    "Sinhala": {
+     "tok_per_sent": 122.1798418972332,
+     "total_tokens": 123646,
+     "bytes_per_tok": 2.798764213965676,
+     "ratio": 4.572537997855109
+    },
     "Urdu": {
      "tok_per_sent": 63.18675889328063,
      "total_tokens": 63945,
      "bytes_per_tok": 3.6234263820470716,
      "ratio": 2.364742428164639
     },
-    "Assamese": {
-     "tok_per_sent": 71.97332015810277,
-     "total_tokens": 72837,
-     "bytes_per_tok": 4.60016200557409,
-     "ratio": 2.693576420990348
+    "Sindhi": {
+     "tok_per_sent": 77.20454545454545,
+     "total_tokens": 78131,
+     "bytes_per_tok": 2.7118685284970114,
+     "ratio": 2.8893532043933288
     },
-    "Nepali": {
-     "tok_per_sent": 79.28754940711462,
-     "total_tokens": 80239,
-     "bytes_per_tok": 4.230760602699435,
-     "ratio": 2.9673089012980287
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 81.46146245059289,
+     "total_tokens": 82439,
+     "bytes_per_tok": 2.767852594039229,
+     "ratio": 3.048666839244111
+    },
+    "Tamil": {
+     "tok_per_sent": 82.03656126482214,
+     "total_tokens": 83021,
+     "bytes_per_tok": 5.078727069054818,
+     "ratio": 3.070189711918938
+    },
+    "Telugu": {
+     "tok_per_sent": 99.9802371541502,
+     "total_tokens": 101180,
+     "bytes_per_tok": 3.4955129472227715,
+     "ratio": 3.7417255279020747
+    },
+    "Kannada": {
+     "tok_per_sent": 98.46739130434783,
+     "total_tokens": 99649,
+     "bytes_per_tok": 3.767022248090799,
+     "ratio": 3.6851077992677785
+    },
+    "Malayalam": {
+     "tok_per_sent": 117.99209486166008,
+     "total_tokens": 119408,
+     "bytes_per_tok": 3.4482865469650275,
+     "ratio": 4.415813024666248
+    },
+    "Manipuri": {
+     "tok_per_sent": 87.58695652173913,
+     "total_tokens": 88638,
+     "bytes_per_tok": 4.150928495679054,
+     "ratio": 3.2779113198476386
+    },
+    "Santali": {
+     "tok_per_sent": 171.50592885375494,
+     "total_tokens": 173564,
+     "bytes_per_tok": 2.127831808439538,
+     "ratio": 6.4185496098517065
     }
    }
   },
@@ -550,47 +982,77 @@
      "bytes_per_tok": 9.379292114196671,
      "ratio": 1.1437209598370568
     },
-    "Bengali": {
-     "tok_per_sent": 39.805335968379445,
-     "total_tokens": 40283,
-     "bytes_per_tok": 8.55651267283966,
-     "ratio": 1.2819998727006554
-    },
     "Marathi": {
      "tok_per_sent": 33.26679841897233,
      "total_tokens": 33666,
      "bytes_per_tok": 10.559941781025367,
      "ratio": 1.071414932213099
     },
-    "Telugu": {
-     "tok_per_sent": 35.798418972332016,
-     "total_tokens": 36228,
-     "bytes_per_tok": 9.762504140443856,
-     "ratio": 1.152950162306664
+    "Nepali": {
+     "tok_per_sent": 47.84683794466403,
+     "total_tokens": 48421,
+     "bytes_per_tok": 7.010842403089568,
+     "ratio": 1.5409903888994971
     },
-    "Tamil": {
-     "tok_per_sent": 35.958498023715414,
-     "total_tokens": 36390,
-     "bytes_per_tok": 11.586727122835944,
-     "ratio": 1.1581057857552033
+    "Sanskrit": {
+     "tok_per_sent": 49.816205533596836,
+     "total_tokens": 50414,
+     "bytes_per_tok": 6.8771968104098065,
+     "ratio": 1.6044172872509705
+    },
+    "Bhojpuri": {
+     "tok_per_sent": 43.52075098814229,
+     "total_tokens": 44043,
+     "bytes_per_tok": 7.45984605953273,
+     "ratio": 1.4016612564445292
+    },
+    "Maithili": {
+     "tok_per_sent": 45.93280632411067,
+     "total_tokens": 46484,
+     "bytes_per_tok": 7.214503915325704,
+     "ratio": 1.4793456813697408
+    },
+    "Awadhi": {
+     "tok_per_sent": 39.91304347826087,
+     "total_tokens": 40392,
+     "bytes_per_tok": 8.183501683501683,
+     "ratio": 1.2854687798357838
+    },
+    "Magahi": {
+     "tok_per_sent": 40.25691699604743,
+     "total_tokens": 40740,
+     "bytes_per_tok": 8.019194894452626,
+     "ratio": 1.2965438227993125
+    },
+    "Chhattisgarhi": {
+     "tok_per_sent": 40.17391304347826,
+     "total_tokens": 40656,
+     "bytes_per_tok": 8.019898661944117,
+     "ratio": 1.2938705365667365
+    },
+    "Kashmiri (Deva)": {
+     "tok_per_sent": 60.5800395256917,
+     "total_tokens": 61307,
+     "bytes_per_tok": 5.177418565579787,
+     "ratio": 1.9510852269110814
+    },
+    "Bengali": {
+     "tok_per_sent": 39.805335968379445,
+     "total_tokens": 40283,
+     "bytes_per_tok": 8.55651267283966,
+     "ratio": 1.2819998727006554
+    },
+    "Assamese": {
+     "tok_per_sent": 90.70355731225297,
+     "total_tokens": 91792,
+     "bytes_per_tok": 3.6502309569461393,
+     "ratio": 2.921265355483419
     },
     "Gujarati": {
      "tok_per_sent": 37.34288537549407,
      "total_tokens": 37791,
      "bytes_per_tok": 8.760498531396363,
      "ratio": 1.2026923811342372
-    },
-    "Kannada": {
-     "tok_per_sent": 37.737154150197625,
-     "total_tokens": 38190,
-     "bytes_per_tok": 9.829274679235402,
-     "ratio": 1.2153904907389725
-    },
-    "Malayalam": {
-     "tok_per_sent": 42.1205533596838,
-     "total_tokens": 42626,
-     "bytes_per_tok": 9.659667808379861,
-     "ratio": 1.356565463687862
     },
     "Punjabi": {
      "tok_per_sent": 43.073122529644266,
@@ -604,23 +1066,65 @@
      "bytes_per_tok": 7.855242855590569,
      "ratio": 1.4644198332378586
     },
+    "Sinhala": {
+     "tok_per_sent": 339.6847826086956,
+     "total_tokens": 343761,
+     "bytes_per_tok": 1.0066761499995636,
+     "ratio": 10.94013748329196
+    },
     "Urdu": {
      "tok_per_sent": 229.49407114624506,
      "total_tokens": 232248,
      "bytes_per_tok": 0.9976404533085322,
      "ratio": 7.3912545350391445
     },
-    "Assamese": {
-     "tok_per_sent": 90.70355731225297,
-     "total_tokens": 91792,
-     "bytes_per_tok": 3.6502309569461393,
-     "ratio": 2.921265355483419
+    "Sindhi": {
+     "tok_per_sent": 209.78853754940712,
+     "total_tokens": 212306,
+     "bytes_per_tok": 0.9979981724492006,
+     "ratio": 6.756603653491185
     },
-    "Nepali": {
-     "tok_per_sent": 47.84683794466403,
-     "total_tokens": 48421,
-     "bytes_per_tok": 7.010842403089568,
-     "ratio": 1.5409903888994971
+    "Kashmiri (Arab)": {
+     "tok_per_sent": 225.6916996047431,
+     "total_tokens": 228400,
+     "bytes_per_tok": 0.9990323992994746,
+     "ratio": 7.268792565718287
+    },
+    "Tamil": {
+     "tok_per_sent": 35.958498023715414,
+     "total_tokens": 36390,
+     "bytes_per_tok": 11.586727122835944,
+     "ratio": 1.1581057857552033
+    },
+    "Telugu": {
+     "tok_per_sent": 35.798418972332016,
+     "total_tokens": 36228,
+     "bytes_per_tok": 9.762504140443856,
+     "ratio": 1.152950162306664
+    },
+    "Kannada": {
+     "tok_per_sent": 37.737154150197625,
+     "total_tokens": 38190,
+     "bytes_per_tok": 9.829274679235402,
+     "ratio": 1.2153904907389725
+    },
+    "Malayalam": {
+     "tok_per_sent": 42.1205533596838,
+     "total_tokens": 42626,
+     "bytes_per_tok": 9.659667808379861,
+     "ratio": 1.356565463687862
+    },
+    "Manipuri": {
+     "tok_per_sent": 81.86660079051383,
+     "total_tokens": 82849,
+     "bytes_per_tok": 4.440970923004502,
+     "ratio": 2.6366558462223915
+    },
+    "Santali": {
+     "tok_per_sent": 365.548418972332,
+     "total_tokens": 369935,
+     "bytes_per_tok": 0.9983240298971441,
+     "ratio": 11.773120743428171
     }
    }
   }

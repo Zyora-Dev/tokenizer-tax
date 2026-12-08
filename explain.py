@@ -5,30 +5,57 @@ R=json.load(open(os.path.join(HERE,"results.json")))["results"]
 C=json.load(open(os.path.join(HERE,"coverage.json")))
 
 SCRIPT={"Hindi":"Devanagari","Marathi":"Devanagari","Nepali":"Devanagari",
- "Bengali":"Bengali","Assamese":"Bengali","Odia":"Oriya","Tamil":"Tamil",
- "Telugu":"Telugu","Kannada":"Kannada","Malayalam":"Malayalam",
- "Gujarati":"Gujarati","Punjabi":"Gurmukhi","Urdu":"Arabic"}
+ "Sanskrit":"Devanagari","Bhojpuri":"Devanagari","Maithili":"Devanagari",
+ "Awadhi":"Devanagari","Magahi":"Devanagari","Chhattisgarhi":"Devanagari",
+ "Kashmiri (Deva)":"Devanagari","Bengali":"Bengali","Assamese":"Bengali",
+ "Manipuri":"Bengali","Odia":"Oriya","Tamil":"Tamil","Telugu":"Telugu",
+ "Kannada":"Kannada","Malayalam":"Malayalam","Gujarati":"Gujarati",
+ "Punjabi":"Gurmukhi","Sinhala":"Sinhala","Santali":"OlChiki",
+ "Urdu":"Arabic","Sindhi":"Arabic","Kashmiri (Arab)":"Arabic"}
 
-print("COVERAGE vs TAX  (tokens in vocab for that script  ->  cost ratio)\n")
-for t in ["Llama-3.1","GPT-4o","Gemma-2","Sarvam-1"]:
-    print(f"--- {t}  (vocab {C[t]['vocab']:,})")
-    print(f"  {'Language':<11}{'script tokens':>15}{'ratio':>9}{'bytes/tok':>11}")
-    pairs=[]
-    for L,s in SCRIPT.items():
-        n=C[t]["counts"][s]; r=R[t]["langs"][L]["ratio"]; b=R[t]["langs"][L]["bytes_per_tok"]
-        pairs.append((n,r,L,b))
-    for n,r,L,b in sorted(pairs):
-        print(f"  {L:<11}{n:>15,}{r:>9.2f}{b:>11.2f}")
-    # rank correlation
-    import statistics
-    xs=[p[0] for p in pairs]; ys=[p[1] for p in pairs]
-    rx=sorted(range(len(xs)),key=lambda i:xs[i]); ry=sorted(range(len(ys)),key=lambda i:ys[i])
-    rkx=[0]*len(xs); rky=[0]*len(ys)
-    for rank,i in enumerate(rx): rkx[i]=rank
-    for rank,i in enumerate(ry): rky[i]=rank
-    n=len(xs); d2=sum((rkx[i]-rky[i])**2 for i in range(n))
-    rho=1-6*d2/(n*(n*n-1))
-    print(f"  Spearman rho(script tokens, cost ratio) = {rho:+.2f}\n")
+print("COVERAGE vs TAX\n")
+print("Coverage is a property of a SCRIPT, not a language: ten languages here\n"
+      "share Devanagari and therefore share its token count. Correlating over\n"
+      "languages double-counts those ties, so the structural claim is tested\n"
+      "per script, one language each.\n")
+
+def spearman(xs, ys):
+    n=len(xs)
+    rx=sorted(range(n),key=lambda i:xs[i]); ry=sorted(range(n),key=lambda i:ys[i])
+    rkx=[0]*n; rky=[0]*n
+    for r,i in enumerate(rx): rkx[i]=r
+    for r,i in enumerate(ry): rky[i]=r
+    d2=sum((rkx[i]-rky[i])**2 for i in range(n))
+    return 1-6*d2/(n*(n*n-1))
+
+print(f"{'Tokenizer':<13}{'scripts':>9}{'rho (per script)':>19}{'rho (per language)':>21}")
+print("-"*62)
+for t in R:
+    first={}
+    for L,sc in SCRIPT.items():
+        if sc not in first: first[sc]=(C[t]["counts"][sc], R[t]["langs"][L]["ratio"])
+    rho_s=spearman([v[0] for v in first.values()],[v[1] for v in first.values()])
+    xs=[C[t]["counts"][s] for s in SCRIPT.values()]
+    ys=[R[t]["langs"][L]["ratio"] for L in SCRIPT]
+    print(f"{t:<13}{len(first):>9}{rho_s:>+19.2f}{spearman(xs,ys):>+21.2f}")
+
+print("\n\nMEDIAN COST PER SCRIPT  (Llama-3.1, sorted by coverage)")
+import statistics as _st
+by={}
+for L,sc in SCRIPT.items(): by.setdefault(sc,[]).append(R["Llama-3.1"]["langs"][L]["ratio"])
+print(f"  {'Script':<13}{'tokens':>8}{'languages':>11}{'median cost':>13}")
+print("  "+"-"*43)
+for sc in sorted(by,key=lambda x:C["Llama-3.1"]["counts"][x]):
+    print(f"  {sc:<13}{C['Llama-3.1']['counts'][sc]:>8,}{len(by[sc]):>11}"
+          f"{_st.median(by[sc]):>12.2f}x")
+
+print("\n\nSAME LANGUAGE, TWO SCRIPTS  (Kashmiri)")
+print("Identical meaning, identical language. Only the script differs.\n")
+print(f"  {'Tokenizer':<13}{'Devanagari':>12}{'Perso-Arabic':>14}{'penalty':>10}")
+print("  "+"-"*47)
+for t in R:
+    d=R[t]["langs"]["Kashmiri (Deva)"]["ratio"]; a=R[t]["langs"]["Kashmiri (Arab)"]["ratio"]
+    print(f"  {t:<13}{d:>12.2f}{a:>14.2f}{a/d:>9.2f}x")
 
 print("\nTHE URDU INVERSION")
 print("Sarvam-1 has 0 Arabic-script tokens. Urdu therefore has no vocabulary\n"
