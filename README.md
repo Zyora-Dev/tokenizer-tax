@@ -8,6 +8,9 @@ measures what that choice costs speakers of Indian languages.
 in English, 8.94x in Malayalam, and 12.16x in Odia.** The cause is not the
 scripts. It is that nobody spent vocabulary on them.
 
+For the full argument, including what the model actually receives and why
+nobody has fixed this, see **[WRITEUP.md](WRITEUP.md)**.
+
 ## Method
 
 [FLORES-200](https://github.com/facebookresearch/flores) devtest: 1012
