@@ -124,5 +124,41 @@
    "OlChiki": 0,
    "Arabic": 0
   }
+ },
+ "Sarvam-M": {
+  "vocab": 131072,
+  "counts": {
+   "Latin": 92140,
+   "Devanagari": 1555,
+   "Bengali": 820,
+   "Oriya": 0,
+   "Tamil": 525,
+   "Telugu": 900,
+   "Kannada": 558,
+   "Malayalam": 377,
+   "Gujarati": 181,
+   "Gurmukhi": 148,
+   "Sinhala": 0,
+   "OlChiki": 0,
+   "Arabic": 9441
+  }
+ },
+ "Sarvam-105B": {
+  "vocab": 262144,
+  "counts": {
+   "Latin": 157496,
+   "Devanagari": 13873,
+   "Bengali": 9979,
+   "Oriya": 3501,
+   "Tamil": 3852,
+   "Telugu": 4314,
+   "Kannada": 4214,
+   "Malayalam": 4028,
+   "Gujarati": 3993,
+   "Gurmukhi": 3839,
+   "Sinhala": 0,
+   "OlChiki": 1391,
+   "Arabic": 8300
+  }
  }
 }

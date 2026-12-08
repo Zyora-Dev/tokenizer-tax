@@ -66,6 +66,22 @@ for t in R:
     print(f"{t:<13}{C[t]['counts']['Arabic']:>15,}{R[t]['langs']['Urdu']['ratio']:>12.2f}"
           f"{R[t]['langs']['Urdu']['bytes_per_tok']:>16.2f}")
 
+print("\n\nSARVAM ACROSS GENERATIONS")
+print("Three tokenizers, two years apart. Coverage added shows up directly.\n")
+GEN=["Sarvam-1","Sarvam-M","Sarvam-105B"]
+print(f"  {'Script':<13}" + "".join(f"{g:>13}" for g in GEN))
+print("  "+"-"*52)
+for sc in ["Devanagari","Oriya","Arabic","OlChiki","Sinhala"]:
+    print(f"  {sc:<13}" + "".join(f"{C[g]['counts'][sc]:>13,}" for g in GEN))
+print()
+print(f"  {'Language':<13}" + "".join(f"{g:>13}" for g in GEN))
+print("  "+"-"*52)
+for L in ["Hindi","Odia","Urdu","Santali","Sinhala"]:
+    print(f"  {L:<13}" + "".join(f"{R[g]['langs'][L]['ratio']:>12.2f}x" for g in GEN))
+print("\n  Arabic 0 -> 8,300 tokens: Urdu 7.39x -> 1.52x")
+print("  Ol Chiki 0 -> 1,391 tokens: Santali 11.77x -> 1.81x")
+print("  Sinhala 0 -> 0 tokens: 10.94x -> 12.64x, now their worst language")
+
 print("\n\nTHE ODIA FINDING")
 print(f"{'Tokenizer':<13}{'Oriya tokens':>14}{'Odia ratio':>12}{'bytes/tok':>11}")
 print("-"*50)

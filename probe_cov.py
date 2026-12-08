@@ -32,7 +32,8 @@ BLOCK={"Latin":(0x0041,0x024F),"Devanagari":(0x0900,0x097F),"Bengali":(0x0980,0x
 
 TOKS=[("Llama-3.1","llama31.json"),("GPT-4o",None),("Qwen2.5","qwen25.json"),
       ("Gemma-2","gemma2.json"),("Mistral-v3","mistral.json"),
-      ("DeepSeek-V3","deepseek.json"),("Sarvam-1","sarvam1.json")]
+      ("DeepSeek-V3","deepseek.json"),("Sarvam-1","sarvam1.json"),
+      ("Sarvam-M","sarvamm.json"),("Sarvam-105B","sarvam105b.json")]
 
 def vocab_strings(name,f):
     if f is None:

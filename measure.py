@@ -25,6 +25,8 @@ TOKENIZERS = [
     ("Mistral-v3", "mistral.json",  32768),
     ("DeepSeek-V3","deepseek.json", 129280),
     ("Sarvam-1",   "sarvam1.json",  68096),
+    ("Sarvam-M",   "sarvamm.json",  131072),
+    ("Sarvam-105B","sarvam105b.json", 262144),
 ]
 
 LANGS = [

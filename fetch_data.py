@@ -18,6 +18,8 @@ TOKENIZERS = {
     "mistral":  "mistralai/Mistral-7B-Instruct-v0.3",
     "deepseek": "deepseek-ai/DeepSeek-V3",
     "sarvam1":  "sarvamai/sarvam-1",
+    "sarvamm":  "sarvamai/sarvam-m",
+    "sarvam105b": "sarvamai/sarvam-105b",
 }
 # GPT-4o's o200k_base comes from tiktoken, not a file.
 

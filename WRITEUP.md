@@ -54,8 +54,8 @@ file is a professional translation of line *n* of the English file. Token
 counts per line therefore compare the cost of **identical meaning**, with
 the script as the only variable.
 
-Seven tokenizers — Llama-3.1, GPT-4o (`o200k_base`), Qwen2.5, Gemma-2,
-Mistral-v3, DeepSeek-V3, Sarvam-1 — across twenty-six languages: every
+Nine tokenizers — Llama-3.1, GPT-4o (`o200k_base`), Qwen2.5, Gemma-2,
+Mistral-v3, DeepSeek-V3, and three generations of Sarvam (1, M, 105B) — across twenty-six languages: every
 Indian language FLORES-200 carries, plus English. Kashmiri appears twice,
 in Devanagari and in Perso-Arabic, which turns out to be the most
 informative pair in the set. 1012 sentences each. No model weights are involved; this measures tokenizers,

@@ -25,6 +25,7 @@ MODELS = [
     ("Mistral-v3",  "mistral.json",  None),
     ("DeepSeek-V3", "deepseek.json", None),
     ("Sarvam-1",    "sarvam1.json",  None),
+    ("Sarvam-105B",  "sarvam105b.json", None),
 ]
 
 SCRIPTS = [
